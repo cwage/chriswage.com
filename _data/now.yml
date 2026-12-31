@@ -25,4 +25,40 @@
   type: article
   date: 2026-09-29
   image: https://quietlife.net/images/moonstack/22-before-after-mild-vs-rl40-1to1.png
-  blurb: "Shooting the moon through a 40-year-old mirror lens, then using Claude Code to measure the real blur, cull shutter-shocked frames, and deconvolve the stack. Including the part where the agent was confidently wrong."
+  blurb: "cool moon photography with an old-ass lens"
+- title: "AIstrophotography"
+  url: https://quietlife.net/2026/10/01/aistrophotography/
+  type: project
+  date: 2026-10-01
+  image: https://quietlife.net/images/aistrophotography/m81_compare_quietsky.jpg
+  blurb: "asked clippy to automate early pixinsight flow and it did a good job"
+- title: "Comet hunting"
+  url: https://quietlife.net/2026/10/13/comet-hunting/
+  type: project
+  date: 2026-10-13
+  image: https://quietlife.net/images/kreutz/strip-bright-comet.png
+  blurb: "found a comet (one of many though)"
+- title: "Blinkenlights"
+  url: https://quietlife.net/2026/12/17/blinkenlights/
+  type: article
+  date: 2026-12-17
+  image: https://quietlife.net/images/tess/blinker-field-labelled.jpg
+  blurb: "found a bunch of binary stars"
+- title: "Eclipse timing"
+  url: https://quietlife.net/2026/12/19/eclipse-timing/
+  type: article
+  date: 2026-12-19
+  image: https://quietlife.net/images/tess/blinker-360951739.jpg
+  blurb: "found a few triple star systems"
+- title: "Andromeda, eight years later"
+  url: https://astro.chriswage.com/2026/12/24/andromeda-eight-years-later
+  type: article
+  date: 2026-12-24
+  image: https://astro.chriswage.com/images/astro/m31/m31-wide.jpg
+  blurb: "took another stab at andromeda processing with new tooling"
+- title: "Rosette and North America"
+  url: https://astro.chriswage.com/2026/12/26/rosette-and-north-america
+  type: photo
+  date: 2026-12-26
+  image: https://astro.chriswage.com/images/astro/rosette-20261226.jpg
+  blurb: "astrophotography is cool"
