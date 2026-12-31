@@ -40,7 +40,7 @@ A current sample of whatever bullshit I'm on:
 
 **[photos.chriswage.com](https://photos.chriswage.com)**: Photoblog. A curated place for photos I thought were good.
 
-**[astro.chriswage.com](https://astro.chriswage.com)**: Astrophotography journal. Detailing my successes and failures as I learn how to photograph space.
+**[astro.chriswage.com](https://astro.chriswage.com)**: Astrophotography journal. Detailing my successes and failures as I learn how to photograph space. Active again after a seven-year hiatus.
 
 **[resume.quietlife.net](https://resume.quietlife.net)**: Resume. "What would you say ... you do here?"
 
@@ -50,9 +50,33 @@ A current sample of whatever bullshit I'm on:
 
 **[dotfiles](https://github.com/cwage/dotfiles)**: Personal dotfiles. 10 years of history in this repo, now cleaned up and organized for use in the above nix setup. Don't look too closely at the git history.
 
+<h2 id="space">Space</h2>
+
+Tools that came out of pointing telescopes (and LLMs) at the sky, and at other people's public data of it.
+
+**[kreutz](https://github.com/cwage/kreutz)**: Finds faint Kreutz sungrazing comets in CCOR and LASCO coronagraph images, as candidates for NASA/NRL's Sungrazer Project.
+
+**[eclipse-timing](https://github.com/cwage/eclipse-timing)**: Eclipse timing of binary stars with TESS and Gaia data. Measurements, figures and reproducible tests.
+
+**[asterism](https://asterism.quietlife.net)**: Web app that plate-solves night-sky phone photos and labels the stars, planets, and constellations in them. No account, location, or compass required.
+
+**[quietsky](https://github.com/cwage/quietsky)**: Astronomical image calibration, stacking and processing from the command line. The PixInsight workflow without the GUI.
+
+**[samefield](https://github.com/cwage/samefield)**: Tools for measuring and comparing two processing results of the same field. Did the new stack bring out faint detail, or just smooth away the noise?
+
+**[cwastro](https://github.com/cwage/cwastro)**: Open software stack for the ZWO ASIAIR Pro (a Raspberry Pi 4) that runs my imaging rig, replacing ZWO's closed app so it can be reached over SSH and driven from scripts.
+
+**[astroink](https://github.com/cwage/astroink)**: Firmware for the Xteink X3 e-reader that shows the latest exposure from the telescope on its e-paper display, over Wi-Fi.
+
 <h2 id="projects">Things I've Built</h2>
 
 A collection of side projects, most built quickly with AI-assisted development to scratch a specific itch. A lot of these were rapidly prototyped as a proof of concept, both of random ideas/needs and also the LLM tools themselves.
+
+**[enrollee](https://github.com/cwage/enrollee)**: Throwaway Linux VMs with a TPM, for testing certificate enrollment against any CA.
+
+**[qemu-vtpm](https://github.com/cwage/qemu-vtpm)**: Nix flake packaging QEMU/KVM, swtpm and UEFI firmware for throwaway TPM-equipped VMs.
+
+**[agentpen](https://github.com/cwage/agentpen)**: Go-based sandbox for LLM coding agents, built on bubblewrap, seccomp-BPF, and user-space networking, so a misbehaving agent can't read your secrets or phone home.
 
 **[whoarewe](https://github.com/cwage/whoarewe)**: Android app for mutual identity verification using rotating 6-digit cryptographic codes. A defense against voice deepfakes and social engineering, with no servers or internet required.
 
